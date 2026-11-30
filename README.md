@@ -163,3 +163,14 @@ This package is open-sourced software licensed under the [MIT License][link_lice
 [download_zip]:https://github.com/avto-dev/vehicle-logotypes/archive/master.zip
 [download_tar]:https://github.com/avto-dev/vehicle-logotypes/archive/master.tar.gz
 [imgix_api]:https://docs.imgix.com/apis/url
+
+## Additions in this fork
+
+This fork tracks [avto-dev/vehicle-logotypes](https://github.com/avto-dev/vehicle-logotypes) and adds makes it doesn't have yet. Their images are in [`logos/`](./logos), served from this repository.
+
+| Make | Source | Licence of the image file |
+|---|---|---|
+| GWM | [GWM 2025 logo](https://commons.wikimedia.org/wiki/File:GWM_2025_logo.svg), Wikimedia Commons | Public domain |
+| KGM | [KG Mobility brand logo](https://commons.wikimedia.org/wiki/File:KG_Mobility_brand_logo.svg), Wikimedia Commons | Public domain |
+
+Each was rendered to 240×180 with a transparent background. The logos remain trademarks of their owners.

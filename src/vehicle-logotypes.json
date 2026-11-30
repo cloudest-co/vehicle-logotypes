@@ -3247,6 +3247,19 @@
       }
     ]
   },
+  "gwm": {
+    "name": "GWM",
+    "code": "GWM",
+    "logotype": {
+      "uri": "https:\/\/raw.githubusercontent.com\/cloudest-co\/vehicle-logotypes\/refs\/heads\/master\/logos\/gwm-logo.png",
+      "width": 240,
+      "height": 180,
+      "mime": "image\/png",
+      "transparent": true,
+      "size": 3991
+    },
+    "alternatives": []
+  },
   "hafei": {
     "name": "Hafei",
     "code": "HAFEI",
@@ -4567,6 +4580,19 @@
         "size": 215305
       }
     ]
+  },
+  "kgm": {
+    "name": "KGM",
+    "code": "KGM",
+    "logotype": {
+      "uri": "https:\/\/raw.githubusercontent.com\/cloudest-co\/vehicle-logotypes\/refs\/heads\/master\/logos\/kgm-logo.png",
+      "width": 240,
+      "height": 180,
+      "mime": "image\/png",
+      "transparent": true,
+      "size": 3513
+    },
+    "alternatives": []
   },
   "kia": {
     "name": "Kia",
